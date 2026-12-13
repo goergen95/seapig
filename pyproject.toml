@@ -62,7 +62,7 @@ dev = [
 ]
 docs = [
     "quarto-cli",
-    "great-docs>=0.14.0",
+    "great-docs>=0.18.0",
     "ipykernel",
     "ipywidgets",
     "importlib_metadata",
