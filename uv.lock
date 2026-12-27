@@ -3574,7 +3574,7 @@ wheels = [
 
 [[package]]
 name = "pyod"
-version = "3.6.9"
+version = "3.6.10"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "joblib" },
@@ -3584,9 +3584,9 @@ dependencies = [
     { name = "scikit-learn" },
     { name = "scipy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/81/87/d0c95d31e2b515ed0f61bf61730ea065c100fceab39b44699e7d6805b42e/pyod-3.6.9.tar.gz", hash = "sha256:9776cd6c9924788e5125d0829e42a9dbac58d17f795e269e50d4c96b40cf6fa7", size = 357697, upload-time = "2026-11-22T02:31:59.281Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c2/60/d1c3ee102988c14fe85d55f2191d7234a052458cae4ad7ddf21971eb6fae/pyod-3.6.10.tar.gz", hash = "sha256:3c77320103cb23bebb8459cc0719bf65f090335e68af5d90a6952ebf3f351eeb", size = 360464, upload-time = "2026-12-17T08:09:49.476Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/72/2e/979c5b1e7018e0fdb7b6701b365d9c4870e103544feede4e56a5b01410f7/pyod-3.6.9-py3-none-any.whl", hash = "sha256:55d7132ca4ede19ed58df5a29a5e0b74aec3fe9a1d40bd0f89322ee2dcee3cf4", size = 421117, upload-time = "2026-11-22T02:31:58.016Z" },
+    { url = "https://files.pythonhosted.org/packages/fb/ec/68d797bf3f5d7e84d91e36a500ce6343f393bdb23a4a164b4063d1291c42/pyod-3.6.10-py3-none-any.whl", hash = "sha256:fddb218147c501593c189aef0cac8a061c4a8f4283c915dd93f384bb280c464f", size = 424657, upload-time = "2026-12-17T08:09:48.141Z" },
 ]
 
 [[package]]
